@@ -1,0 +1,7 @@
+/userbackend/target/
+/userbackend/.env
+
+/userfrontend/node_modules/
+/userfrontend/.env
+
+.DS_Store
